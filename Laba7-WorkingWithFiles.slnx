@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Laba7-WorkingWithFiles/Laba7-WorkingWithFiles.vcxproj" Id="265dd333-b273-44d5-a9e8-d13d1e5a91c8" />
+</Solution>
