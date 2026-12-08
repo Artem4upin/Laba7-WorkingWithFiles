@@ -1,0 +1,6 @@
+Monopoly; Economic; 2; 6; 90
+Catan; Economic; 2; 5; 45
+Bunker; Discussion; 4; 16; 45
+Mafia; Discussion; 6; 16; 30
+Uno; Card; 2; 10; 20
+Evolution; Strategy; 2; 4; 30
